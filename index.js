@@ -1,0 +1,2 @@
+///Le fichier index.js est le point d'entrée de l'application. 
+// Il contient le code principal qui initialise et configure l'application, ainsi que les routes et les middlewares nécessaires pour gérer les requêtes HTTP.
